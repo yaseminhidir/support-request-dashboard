@@ -1,0 +1,114 @@
+{
+  "requests": [
+    {
+      "id": "MKT-001",
+      "title": "Significant drop in Google Ads click volume",
+      "customer": "Nova Retail",
+      "status": "In Progress",
+      "priority": "High",
+      "createdAt": "2025-12-20T09:15:00Z",
+      "updatedAt": "2025-12-28T10:30:00Z",
+      "lastCommentAt": null,
+      "tags": ["ads", "google-ads", "performance"]
+    },
+    {
+      "id": "MKT-002",
+      "title": "Organic search traffic decline on product pages",
+      "customer": "Acme Corp",
+      "status": "Done",
+      "priority": "Medium",
+      "createdAt": "2025-12-18T11:00:00Z",
+      "updatedAt": "2025-12-30T08:45:00Z",
+      "lastCommentAt": "2025-12-30T08:45:00Z",
+      "tags": ["seo", "traffic", "analytics"]
+    },
+    {
+      "id": "MKT-003",
+      "title": "Email campaign is not generating expected responses",
+      "customer": "Beta Solutions",
+      "status": "New",
+      "priority": "High",
+      "createdAt": "2026-01-02T14:20:00Z",
+      "updatedAt": "2026-01-02T14:20:00Z",
+      "lastCommentAt": null,
+      "tags": ["email", "campaign", "crm"]
+    },
+    {
+      "id": "MKT-004",
+      "title": "Landing page conversion rate below expectations",
+      "customer": "Delta Industries",
+      "status": "In Progress",
+      "priority": "Low",
+      "createdAt": "2025-12-10T10:00:00Z",
+      "updatedAt": "2025-12-22T16:10:00Z",
+      "lastCommentAt": "2025-12-22T16:10:00Z",
+      "tags": ["landing-page", "conversion", "performance"]
+    },
+    {
+      "id": "MKT-005",
+      "title": "No sales increase despite higher Meta Ads budget",
+      "customer": "Omega Labs",
+      "status": "Done",
+      "priority": "High",
+      "createdAt": "2025-12-22T07:40:00Z",
+      "updatedAt": "2025-12-23T09:00:00Z",
+      "lastCommentAt": "2025-12-23T09:00:00Z",
+      "tags": ["ads", "meta", "budget"]
+    },
+    {
+      "id": "MKT-006",
+      "title": "Preparation of monthly marketing performance report",
+      "customer": "Nova Retail",
+      "status": "Done",
+      "priority": "Low",
+      "createdAt": "2025-12-15T09:00:00Z",
+      "updatedAt": "2025-12-16T12:30:00Z",
+      "lastCommentAt": "2025-12-16T12:25:00Z",
+      "tags": ["reporting", "analytics"]
+    },
+    {
+      "id": "MKT-007",
+      "title": "Social media engagement lower than expected",
+      "customer": "Pixel Agency",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdAt": "2025-12-21T13:10:00Z",
+      "updatedAt": "2025-12-24T09:00:00Z",
+      "lastCommentAt": null,
+      "tags": ["social-media", "engagement", "content"]
+    },
+    {
+      "id": "MKT-008",
+      "title": "Target audience cannot be clearly defined for new campaign",
+      "customer": "Bright Commerce",
+      "status": "Waiting on Customer",
+      "priority": "Low",
+      "createdAt": "2025-12-27T16:45:00Z",
+      "updatedAt": "2025-12-27T16:45:00Z",
+      "lastCommentAt": null,
+      "tags": ["campaign", "targeting", "strategy"]
+    },
+    {
+      "id": "MKT-009",
+      "title": "Decrease in CRM-generated leads over the last week",
+      "customer": "Acme Corp",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdAt": "2025-12-26T10:30:00Z",
+      "updatedAt": "2025-12-29T14:20:00Z",
+      "lastCommentAt": "2025-12-29T14:20:00Z",
+      "tags": ["crm", "leads", "sales"]
+    },
+    {
+      "id": "MKT-010",
+      "title": "Sales reporting unavailable after influencer campaign",
+      "customer": "Omega Labs",
+      "status": "New",
+      "priority": "High",
+      "createdAt": "2026-01-01T11:00:00Z",
+      "updatedAt": "2026-01-01T11:00:00Z",
+      "lastCommentAt": null,
+      "tags": ["influencer", "reporting", "sales"]
+    }
+  ]
+}
